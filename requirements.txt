@@ -1,0 +1,4 @@
+# No external dependencies — pure Python RAG
+# Optional: add these for production use
+# openai>=1.0  # for LLM API calls
+# sentence-transformers>=2.0  # for better embeddings
